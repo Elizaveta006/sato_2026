@@ -87,7 +87,7 @@ export default {
 .ad-link {
   position: absolute;
   bottom: 50px;
-  left: 50%;
+  left: 0%;
   background: rgb(0,0,0,0.5);
   transform: translate(-50%, 0);
   padding: 5px 15px;
